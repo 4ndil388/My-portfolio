@@ -1,11 +1,11 @@
 import { ImageWithFallback } from './figma/ImageWithFallback';
-import projectImage from '../../imports/think.png';
 import projectImage1 from '../../imports/blu.png';
-import projectImage2 from '../../imports/afro3.png';
-import projectImage3 from '../../imports/tnl.png';
-import projectImage4 from '../../imports/crm.png';
-import projectImage5 from '../../imports/afro4.png';
-import projectImage6 from '../../imports/afro5.png';
+import projectImage2 from '../../imports/afro5.png';
+import projectImage3 from '../../imports/afro4.png';
+import projectImage4 from '../../imports/afro2.png';
+import projectImage5 from '../../imports/think.png';
+import projectImage6 from '../../imports/tnl.png';
+import projectImage7 from '../../imports/crm.png';
 
 interface SmallProject {
   title: string;
@@ -16,46 +16,46 @@ interface SmallProject {
 
 const additionalProjects: SmallProject[] = [
   {
-    title: "Thinkspire Media",
-    category: "WordPress to React (Under Construction)",
-    image: projectImage,
-    link: "http://thinkspire.co.za/"
-  },
-  {
     title: "Blujeansz",
-    category: "WordPress to React (Under Construction)",
+    category: "React + FastAPI CMS",
     image: projectImage1,
     link: "https://blujeansz.com/"
   },
   {
-    title: "Afrotods Website",
-    category: "WordPress to React (Under Construction)",
+    title: "The Afroville Library",
+    category: "Android App (in testing)",
     image: projectImage2,
     link: "https://afrotods.com"
   },
   {
+    title: "Afroville Library Reader",
+    category: "React Web Reader",
+    image: projectImage3,
+    link: "https://afrotods.com"
+  },
+  {
+    title: "Afroville Admin Dashboard",
+    category: "Access-code Management",
+    image: projectImage4,
+    link: "#contact"
+  },
+  {
+    title: "Thinkspire Media",
+    category: "WordPress to React (New Domain Coming)",
+    image: projectImage5,
+    link: "#contact"
+  },
+  {
     title: "Taranis Novus",
     category: "WordPress Website",
-    image: projectImage3,
+    image: projectImage6,
     link: "https://tnlafrica.com/"
   },
   {
     title: "Taranis Novus CRM",
     category: "Perfex CRM",
-    image: projectImage4,
+    image: projectImage7,
     link: "#contact"
-  },
-  {
-    title: "Afroville Library Website",
-    category: "React Website",
-    image: projectImage5,
-    link: "https://book.afrotods.com/"
-  },
-  {
-    title: "Afroville Library App",
-    category: "Book App",
-    image: projectImage6,
-    link: "https://book.afrotods.com/"
   }
 ];
 

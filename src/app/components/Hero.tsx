@@ -27,12 +27,13 @@ export function Hero() {
               Yandisa Hlangwana
             </h1>
             <p className="text-xl md:text-2xl text-cyan-400">
-              Website Developer | React | CMS (HubSpot, WordPress) | Marketing & Performance Websites
+              Full-stack Developer | React &middot; FastAPI &middot; PostgreSQL | Android apps on Google Play
             </p>
           </div>
 
           <p className="text-lg md:text-xl text-gray-400 max-w-3xl mx-auto leading-relaxed">
-          I design and develop high-performing marketing websites that drive conversions, support SEO, and scale with business growth.
+            I build the whole stack and keep it running: React front ends, the FastAPI services and Postgres behind them,
+            Android apps published on Google Play, and the deployment pipelines that ship all of it.
           </p>
 
           <div className="flex flex-col sm:flex-row gap-4 justify-center pt-8">

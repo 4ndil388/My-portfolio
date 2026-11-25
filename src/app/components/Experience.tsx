@@ -10,7 +10,16 @@ export function Experience() {
             </div>
 
             <p className="text-xl text-gray-300 leading-relaxed">
-              4+ years building marketing websites in an agency environment, collaborating with SEO and paid media teams to deliver performance-driven digital experiences.
+              5+ years building for the web. I started in an agency, making marketing websites alongside SEO and paid
+              media teams, and now build and run products end to end &mdash; the API and its database, the front end on
+              top, the Android app in the store, and the pipeline that deploys all three.
+            </p>
+
+            <p className="text-lg text-gray-400 leading-relaxed">
+              That includes the parts nobody sees until they break: migrations that run before the server starts,
+              health checks that catch a database which can read but not write, dependencies pinned so a routine
+              rebuild cannot change the code underneath you, and release signing that refuses to produce an unsigned
+              build.
             </p>
           </div>
         </div>

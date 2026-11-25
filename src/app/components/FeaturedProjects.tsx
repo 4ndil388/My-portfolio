@@ -1,8 +1,10 @@
 import { ImageWithFallback } from './figma/ImageWithFallback';
 import projectImage from '../../imports/prodculator.png';
 import projectImage2 from '../../imports/deo.png';
-import projectImage3 from '../../imports/afro.png';
-import projectImage4 from '../../imports/afro2.png';
+import projectImage3 from '../../imports/afro3.png';
+import projectImage4 from '../../imports/fabian.png';
+import projectImage5 from '../../imports/afro.png';
+import projectImage6 from '../../imports/playground.png';
 
 interface Project {
   title: string;
@@ -15,10 +17,38 @@ interface Project {
 const featuredProjects: Project[] = [
   {
     title: "Prodculator",
-    description: "A smart productivity tool that turns time, effort, and goals into measurable insights for better performance and decision-making.",
-    tags: ["React", "Figma", "SEO"],
+    description: "Film-finance planning for producers: budget and territory modelling, incentive and grant data, and paid PDF reports generated on a background worker so they survive a restart.",
+    tags: ["React", "FastAPI", "PostgreSQL", "Stripe"],
     image: projectImage,
     link: "https://www.prodculator.com/"
+  },
+  {
+    title: "Afrotods",
+    description: "Storefront, checkout and admin for a children's publishing brand. Stripe and Paystack payments, access codes that unlock the apps, and a dashboard the team runs without me.",
+    tags: ["React", "FastAPI", "Stripe", "Paystack"],
+    image: projectImage3,
+    link: "https://afrotods.com"
+  },
+  {
+    title: "Fabian Adeoye Lojede",
+    description: "Site and booking enquiries for the actor and writer. Every section — gallery, press, films, speaking, books — is editable from the admin panel, so the site changes without a deploy.",
+    tags: ["React", "FastAPI", "PostgreSQL", "CMS"],
+    image: projectImage4,
+    link: "https://fabianlojede.com/"
+  },
+  {
+    title: "The Afrotods Storybook",
+    description: "An illustrated African story in four parts, published on Google Play. The video ships inside the app rather than streaming, so it plays wherever the child happens to be.",
+    tags: ["Capacitor", "Android", "Google Play"],
+    image: projectImage5,
+    link: "https://play.google.com/store/apps/details?id=com.afrotods.app"
+  },
+  {
+    title: "The Afrotods Playground",
+    description: "Five games for young children — catch, match, colouring, word and quiz. The difficulty answers how the child is actually doing: two misses in a row and the game quietly eases off.",
+    tags: ["Capacitor", "Android", "Google Play"],
+    image: projectImage6,
+    link: "https://play.google.com/store/apps/details?id=com.afrotods.games"
   },
   {
     title: "Deo Media",
@@ -26,20 +56,6 @@ const featuredProjects: Project[] = [
     tags: ["WordPress", "React", "Custom Theme"],
     image: projectImage2,
     link: "https://deomedia.net/"
-  },
-  {
-    title: "The Afrotods app",
-    description: "A culturally-driven kids’ app that blends African storytelling, education, and interactive play to build confident, curious young minds.",
-    tags: ["React", "Capacitor", "Mobile"],
-    image: projectImage3,
-    link: "https://play.google.com/store/apps/details?id=com.afrotods.app"
-  },
-  {
-    title: "Afroville Admin Dashboard",
-    description: "A centralized admin platform that generates, manages, and tracks unique access codes for seamless digital library distribution and user control.",
-    tags: ["React", "Dashboard", "Components"],
-    image: projectImage4,
-    link: "#contact"
   }
 ];
 
